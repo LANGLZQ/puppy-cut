@@ -1,0 +1,4 @@
+[
+  {"title": "销量汇报", "labels": "一月|二月|三月", "values": "12|19|26", "output": "sales"},
+  {"title": "访问汇报", "labels": "一月|二月|三月", "values": "30|45|60", "output": "visits"}
+]

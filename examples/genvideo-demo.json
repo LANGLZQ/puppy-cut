@@ -1,0 +1,33 @@
+{
+  "name": "代码生成视频演示",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "background": "#14141c",
+  "scenes": [
+    {
+      "type": "title",
+      "duration": 2.5,
+      "title": "本周汇报",
+      "subtitle": "数据一览",
+      "animation": "slide_up",
+      "style": {"color": "#ffffff", "accent": "#ffb020", "font_size": 110, "subtitle_size": 44, "position": "center"}
+    },
+    {
+      "type": "chart",
+      "duration": 4,
+      "title": "访问量",
+      "animation": "fade",
+      "chart": {"kind": "bar", "labels": "周一|周二|周三|周四|周五", "values": "30|45|38|60|52", "unit": "次"},
+      "style": {"color": "#ffffff", "accent": "#ffb020", "bar_color": "#ffb020", "font_size": 64, "subtitle_size": 36}
+    },
+    {
+      "type": "subtitle",
+      "duration": 2.5,
+      "text": "把重复的剪辑交给代码",
+      "subtitle": "—— 小狗剪辑",
+      "animation": "fade",
+      "style": {"color": "#ffffff", "accent": "#ffb020", "font_size": 68, "subtitle_size": 38, "position": "center", "box": false}
+    }
+  ]
+}
